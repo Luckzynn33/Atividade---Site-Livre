@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    background-color: #f0f8ff;
+    color: #2c3e50;
+    line-height: 1.6;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background-color: #2c3e50;
+    border-bottom: 1px solid #eee;
+
+}
+.logo{
+    color: #f1c40f;
+    font-weight: bold;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.logo-img{
+    height: 24px;
+    width: auto;
+}
+.navbar nav a{
+    margin: 0 15px;
+    text-decoration: none;
+    color: #ecf0f1;
+    font-size: 0.9rem;
+} 
+.navbar nav a:hover{
+    color: #f1c40f;
+}
+.btn-top{
+    background-color: #333;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.btn-top:hover{
+    background-color: #8b0000;
+}
+.container{
+    max-width: 900px;
+    margin: auto;
+    text-align: center;
+    padding: 50px 20px;
+}
+.hero h1{
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    color: #a52a2a;
+}
+.resumo{
+    color: #34495e;
+    margin-bottom: 50px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+
+}
+.capa-jogo img{
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    border-radius: 10px;
+    background-color: #eee;
+    margin-bottom: 100px;
+}
+.tagline{
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    color: #7f8c8d;
+    letter-spacing: 1px;
+}
+.grid-iniciais{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+    flex-wrap: wrap;
+    flex: 1;
+}
+.grid-iniciais img{
+    width: 100px;
+}
+.blog-card{
+    background-color: #fff;
+    width: 280px;
+    border: 1px solid #ddd;
+    text-align: left;
+    display: flex ;
+    flex-direction: column;
+    box-shadow: 0.3s ease;
+}
+.blog.card:hover{
+    box-shadow: 0 8px 16px;
+}
+.card-header{
+    max-height: 140px;
+    width: auto;
+}
+.card-body{
+    padding: 20px;
+}
+.categoria{
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: #888;
+    font-weight: bold;
+    display: block;
+    margin-bottom: 10px; 
+}
+.cord-body h3{
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 20px;
+}
+.read-more{
+    text-decoration: none;
+    font-size: 0.85rem;
+    color: #333;
+    font-weight: bold;
+    border-bottom: 1px solid #333;
+}
+.lendarios {
+    margin-top: 80px; /* Mantém a distância que você queria entre as seções */
+    padding: 20px;
+    text-align: center;
+}
+
+.grid-lendarios {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap; /* Garante que se a tela for pequena, os cards se ajustem */
+    margin-top: 30px;
+}
+blog-card .card-header {
+    height: 350px; /* Pokémon maiores no card */
+}
+.blog-card .card-header img {
+    width: auto;
+    height: 100px;         /* Define uma altura fixa para todas as imagens */
+    object-fit: contain;

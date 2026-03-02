@@ -1,0 +1,1 @@
+<img src="/image/print-site.png" alt="Print Site">
